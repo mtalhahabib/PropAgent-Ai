@@ -1,0 +1,153 @@
+[
+  {
+    "id": "PROP001",
+    "address": "42 Mercer Street, Wentworthville NSW 2145",
+    "suburb": "Wentworthville",
+    "state": "NSW",
+    "price": 1150000,
+    "land_size": 650,
+    "bedrooms": 3,
+    "type": "House",
+    "zoning": "R2 Low Density Residential",
+    "listed_days": 12,
+    "comp_sales": [
+      {"address": "38 Mercer St", "price": 1820000, "type": "Duplex", "date": "2024-03-15"},
+      {"address": "71 Station Rd", "price": 1750000, "type": "Duplex", "date": "2024-02-20"},
+      {"address": "14 Oval Ave", "price": 1890000, "type": "Duplex", "date": "2024-01-10"}
+    ],
+    "dev_cost_estimate": 420000,
+    "est_sale_value": 1890000,
+    "min_lot_size_subdivision": 600
+  },
+  {
+    "id": "PROP002",
+    "address": "17 Banksia Road, Blacktown NSW 2148",
+    "suburb": "Blacktown",
+    "state": "NSW",
+    "price": 980000,
+    "land_size": 556,
+    "bedrooms": 3,
+    "type": "House",
+    "zoning": "R3 Medium Density Residential",
+    "listed_days": 5,
+    "comp_sales": [
+      {"address": "22 Banksia Rd", "price": 1580000, "type": "Duplex", "date": "2024-03-01"},
+      {"address": "9 Palm Ave", "price": 1620000, "type": "Duplex", "date": "2024-02-14"}
+    ],
+    "dev_cost_estimate": 390000,
+    "est_sale_value": 1620000,
+    "min_lot_size_subdivision": 500
+  },
+  {
+    "id": "PROP003",
+    "address": "88 Rawson Street, Auburn NSW 2144",
+    "suburb": "Auburn",
+    "state": "NSW",
+    "price": 1320000,
+    "land_size": 720,
+    "bedrooms": 4,
+    "type": "House",
+    "zoning": "R2 Low Density Residential",
+    "listed_days": 21,
+    "comp_sales": [
+      {"address": "92 Rawson St", "price": 2100000, "type": "Duplex", "date": "2024-03-20"},
+      {"address": "45 Park Rd", "price": 2050000, "type": "Duplex", "date": "2024-01-30"}
+    ],
+    "dev_cost_estimate": 460000,
+    "est_sale_value": 2100000,
+    "min_lot_size_subdivision": 600
+  },
+  {
+    "id": "PROP004",
+    "address": "5 Eucalyptus Drive, Penrith NSW 2750",
+    "suburb": "Penrith",
+    "state": "NSW",
+    "price": 850000,
+    "land_size": 480,
+    "bedrooms": 3,
+    "type": "House",
+    "zoning": "R1 General Residential",
+    "listed_days": 8,
+    "comp_sales": [
+      {"address": "11 Blue Mtn Rd", "price": 1300000, "type": "Duplex", "date": "2024-02-28"}
+    ],
+    "dev_cost_estimate": 380000,
+    "est_sale_value": 1300000,
+    "min_lot_size_subdivision": 500
+  },
+  {
+    "id": "PROP005",
+    "address": "33 Victoria Street, Parramatta NSW 2150",
+    "suburb": "Parramatta",
+    "state": "NSW",
+    "price": 1480000,
+    "land_size": 810,
+    "bedrooms": 4,
+    "type": "House",
+    "zoning": "R2 Low Density Residential",
+    "listed_days": 3,
+    "comp_sales": [
+      {"address": "27 Victoria St", "price": 2350000, "type": "Duplex", "date": "2024-03-25"},
+      {"address": "51 Church St", "price": 2280000, "type": "Duplex", "date": "2024-03-10"},
+      {"address": "8 Macquarie Rd", "price": 2400000, "type": "Duplex", "date": "2024-02-05"}
+    ],
+    "dev_cost_estimate": 490000,
+    "est_sale_value": 2380000,
+    "min_lot_size_subdivision": 600
+  },
+  {
+    "id": "PROP006",
+    "address": "14 Jacaranda Ave, Rydalmere NSW 2116",
+    "suburb": "Rydalmere",
+    "state": "NSW",
+    "price": 1750000,
+    "land_size": 590,
+    "bedrooms": 3,
+    "type": "House",
+    "zoning": "R2 Low Density Residential",
+    "listed_days": 30,
+    "comp_sales": [
+      {"address": "18 Jacaranda Ave", "price": 2100000, "type": "Duplex", "date": "2024-01-20"}
+    ],
+    "dev_cost_estimate": 430000,
+    "est_sale_value": 2100000,
+    "min_lot_size_subdivision": 600
+  },
+  {
+    "id": "PROP007",
+    "address": "9 Coral Sea Road, Liverpool NSW 2170",
+    "suburb": "Liverpool",
+    "state": "NSW",
+    "price": 920000,
+    "land_size": 632,
+    "bedrooms": 3,
+    "type": "House",
+    "zoning": "R2 Low Density Residential",
+    "listed_days": 15,
+    "comp_sales": [
+      {"address": "15 Coral Sea Rd", "price": 1580000, "type": "Duplex", "date": "2024-03-05"},
+      {"address": "3 Anzac Ave", "price": 1550000, "type": "Duplex", "date": "2024-02-10"}
+    ],
+    "dev_cost_estimate": 370000,
+    "est_sale_value": 1580000,
+    "min_lot_size_subdivision": 600
+  },
+  {
+    "id": "PROP008",
+    "address": "61 Pacific Highway, Hornsby NSW 2077",
+    "suburb": "Hornsby",
+    "state": "NSW",
+    "price": 1900000,
+    "land_size": 700,
+    "bedrooms": 5,
+    "type": "House",
+    "zoning": "R3 Medium Density Residential",
+    "listed_days": 45,
+    "comp_sales": [
+      {"address": "55 Pacific Hwy", "price": 2500000, "type": "Duplex", "date": "2024-03-18"}
+    ],
+    "dev_cost_estimate": 500000,
+    "est_sale_value": 2500000,
+    "min_lot_size_subdivision": 500
+  }
+]
